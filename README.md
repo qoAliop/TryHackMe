@@ -11,5 +11,3 @@ I use these writeups to record how I approached each room: what I noticed, why I
 - **Ranking:** Top 3%
 - **Points:** 15.5k
 - **Capability score:** 53
-
-In command examples, replace `LAB_IP` with the address assigned to your room instance and adjust local wordlist or capture paths as needed.
